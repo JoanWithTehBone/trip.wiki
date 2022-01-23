@@ -2,8 +2,10 @@
 
 In this wiki, you can find the whole documentation of our game, made for the children of Basisschool de Regenboog (2021-2022).
 
-* [Introduction](https://github.com/JoanWithTehBone/trip/wiki/Introduction)
+* [Introduction](https://github.com/JoanWithTehBone/trip/wiki/2-Introduction)
 
-* [Research Information](https://github.com/JoanWithTehBone/trip/wiki/Research-Information)
+* [Creation Process](https://github.com/JoanWithTehBone/trip/wiki/3-Creation-Process)
 
-* [UML Diagrams](https://github.com/JoanWithTehBone/trip/wiki/UML-Diagrams)
+* [Research Information](https://github.com/JoanWithTehBone/trip/wiki/4-Research-Information)
+
+* [UML Diagrams](https://github.com/JoanWithTehBone/trip/wiki/5-UML-Diagrams)
