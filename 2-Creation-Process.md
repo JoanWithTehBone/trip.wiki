@@ -22,3 +22,16 @@ Sprint 3:
 * Finalise visual details
 * Have the game transition from Start Screen \-> Villager Quests \-> Monster Fight  \-> End Game Screen
 * Complete project documentation
+
+***
+
+## Initial Results
+
+Sprint 1: 
+
+Gif of the start screen
+Gif of the dialogue
+
+Sprint 2 & 3: 
+
+Gif of final product
