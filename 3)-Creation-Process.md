@@ -8,7 +8,6 @@
 
 ***
 
-
 ## Planning
 Sprint 1:
 * Create Player and interactable objects on the canvas
