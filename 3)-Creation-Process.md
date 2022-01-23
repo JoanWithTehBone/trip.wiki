@@ -21,4 +21,4 @@ Sprint 2:
 
 Sprint 3:
 * Finalise visual details
-* Have the game transition from Start Screen \-> Villager Quests \-> Monster Fight \-> End Game Screen
+* Have the game transition from Start Screen \-> Villager Quests \-> Monster Fight  \-> End Game Screen
