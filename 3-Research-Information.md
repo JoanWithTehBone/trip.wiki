@@ -12,7 +12,7 @@ How can we combat false information/fake news?
 
 ![Child Persona Mindmap](https://i.gyazo.com/2ccb1be48b69de19399a2550ead31b7b.png)
 
-## Research Information
+## Research Links
 
 [Ofcom: Children and parents: media use and attitudes report 2020/21](https://www.ofcom.org.uk/__data/assets/pdf_file/0025/217825/children-and-parents-media-use-and-attitudes-report-2020-21.pdf)
 
