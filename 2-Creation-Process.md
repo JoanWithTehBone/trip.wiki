@@ -25,7 +25,7 @@ Sprint 3:
 
 ***
 
-## Initial Results
+## Sprint Results
 
 Sprint 1: 
 
