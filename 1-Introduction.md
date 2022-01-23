@@ -10,6 +10,6 @@ We want the player to engage with the story so that they can learn
 Know about misinformation things/what it looks like
 
 ## The research behind it
-Ofcom reports
-Irish Times article - engagement in games
-Alex's article about the image used out of time
+Ofcom reports  
+Irish Times article - engagement in games  
+Alex's article about the image used out of time 
