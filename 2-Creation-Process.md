@@ -12,26 +12,37 @@
 Sprint 1:
 * Create Player and interactable objects on the canvas
 * Have the game display specific prompts when player is colliding with an object
+  
+![Sprint 1 Board](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/Sprint-1-Board.PNG)
 
 Sprint 2:
 * Create "quests" for each NPC
 * Display the dialogue/quest details to the screen
 * Prepare a demonstration for the school children
-
+  
+![Sprint 2 Board](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/Sprint-2-Board.PNG)
+  
 Sprint 3:
 * Finalise visual details
 * Have the game transition from Start Screen \-> Villager Quests \-> Monster Fight  \-> End Game Screen
 * Complete project documentation
+  
+![Sprint 3 Board](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/Sprint-3-Board.PNG)
 
 ***
 
 ## Sprint Results
 
-Sprint 1: 
+Sprint 1:  
 
-Gif of the start screen
-Gif of the dialogue
+Below are the initial results where the team successfully coded the main player, with move and interaction commands, and added 3 separate objects to the screen for the player to interact with and receive multiple lines of dialogue. This formed the base code for the game as a whole, before implementing visuals.  
+  
+![Game Start](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/TestingGIFs/Game-Start-Testing.gif)  
+  
+![Interacting with objects](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/TestingGIFs/Collision-Dialogue-Testing.gif)  
 
 Sprint 2 & 3: 
+  
+Below is the final product of the game, where in Sprint 2 we developed upon the added objects and set the game visuals. In Sprint 3 we combined all working pieces of code and tested the game, ensuring it ran without encountering critical errors.  
 
-Gif of final product
+![Final Product](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/TestingGIFs/Final-Product-Start.gif)
