@@ -3,13 +3,12 @@
 ***
 
 ## About the game
-The game has a player going around the village helping the townsfolk by completing quests
-Quests focus on areas of misinformation
+The game focuses on using children's critical thinking and assessment skills, where they play as a hero (on his way to fight a monster) who arrives at a village looking to replace the items that he lost. By completing quests given by the villagers, the player will be introduced to different types of misinformation and will have to solve these riddles/puzzles to receive a reward in return.
 
 
 ## What are we trying to solve?
-We want the player to engage with the story so that they can learn
-Know about misinformation things/what it looks like
+* We aim to help develop the skills needed through player engagement in the quests, showing possible issues that they could come across. in a relateable manner.  
+* Introduce the children to basic critical thinking skills through these quests.
 
 ## The research behind it
   
