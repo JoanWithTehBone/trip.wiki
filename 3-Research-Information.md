@@ -34,3 +34,5 @@ How can we combat false information/fake news?
 [Fake News Image: Justin Bieber concert tweet = McCartney concert](https://junkee.com/justin-bieber-paul-mccartney-concert-tweet/258099)
   
 [Using Serious Gaming to promote internet safety](https://www.irishtimes.com/news/education/media-literacy-class-teaching-young-people-to-spot-fake-news-1.4161422)
+
+[Safer Internet Day Website](https://www.saferinternetday.org/en-GB/)
