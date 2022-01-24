@@ -31,6 +31,8 @@ How can we combat false information/fake news?
 
 [Ofcom: Children and parents: media use and attitudes report 2020/21](https://www.ofcom.org.uk/__data/assets/pdf_file/0025/217825/children-and-parents-media-use-and-attitudes-report-2020-21.pdf)
   
+[London School of Economics & Political Science Report](http://eprints.lse.ac.uk/33733/1/Digital%20literacy%20and%20safety%20skills%20%28lsero%29.pdf)
+  
 [Fake News Image: Justin Bieber concert tweet = McCartney concert](https://junkee.com/justin-bieber-paul-mccartney-concert-tweet/258099)
   
 [Using Serious Gaming to promote internet safety](https://www.irishtimes.com/news/education/media-literacy-class-teaching-young-people-to-spot-fake-news-1.4161422)
