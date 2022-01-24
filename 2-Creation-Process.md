@@ -46,3 +46,9 @@ Sprint 2 & 3:
 Below is the final product of the game, where in Sprint 2 we developed upon the added objects and set the game visuals. In Sprint 3 we combined all working pieces of code and tested the game, ensuring it ran without encountering critical errors.  
 
 ![Final Product](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/TestingGIFs/Final-Product-Start.gif)
+
+## Feedback received from the school children
+* They liked the setting and the look of the game
+* They wanted to see more things in the village
+* Liked that they could fight a monster, but some wanted to not fight and talk to it instead
+* Were invested in solving the test riddle/logic puzzle from the Baker quest, liked the idea of other quests like that
