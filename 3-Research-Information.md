@@ -1,16 +1,31 @@
 ## Initial Exploratory Notes
 ### MAIN QUESTION
-How can we help children to recognize false information on the internet and teach them how to deal with it through a game? 
-
+How can we help children to recognize false information on the internet and teach them how to deal with it through a game?  
+* Can highlighting it be taught in a fun way?
+* Do they know about fake news?
+  
 #### Sub Questions 
 
 What is false information/fake news? 
-
+* Any statement or representation of fact that is not true and that was made intentionally, knowingly or without having taken reasonable steps to ascertain whether or not the information was true. 
+  
 What ways can children recognise false information/fake news? 
+* Check where the information is coming from, is the same news being shared somewhere else?
+* Think about why this news is being shared/why people are talking about it?
+* Ask others if they heard about it, or where they found the news
+* Look up the topic yourself, see what you can find about it that maybe others haven't posted about
+  
+How can we combat false information/fake news?
+* Report it to someone \- friends, family, through social media's report functions
+* Don't let it negatively affect you, don't react to it
+* Don't engage with it
+* Think about it before you post something that might be fake news
 
-How can we combat false information/fake news? 
+***
 
 ![Child Persona Mindmap](https://i.gyazo.com/2ccb1be48b69de19399a2550ead31b7b.png)
+
+***
 
 ## Research Links
 
