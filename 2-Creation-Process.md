@@ -47,6 +47,8 @@ Below is the final product of the game, where in Sprint 2 we developed upon the 
 
 ![Final Product](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/TestingGIFs/Final-Product-Start.gif)
 
+***
+
 ## Feedback received from the school children
 * They liked the setting and the look of the game
 * They wanted to see more things in the village
