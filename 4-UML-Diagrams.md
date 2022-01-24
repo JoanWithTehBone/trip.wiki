@@ -6,7 +6,7 @@
 
 # Final UML Diagram (21-01-2022)
 ## Main Body
-![Updated UML](https://github.com/JoanWithTehBone/trip/blob/38f30b1de92b32e14f05139e48f0d4ed1c7c87c4/assets/img/GameDocs/UML/Trip%20-%20Updated.jpg)
+![Updated UML](https://github.com/JoanWithTehBone/trip/blob/8dc5c78f369c7d2aa6d7d5a8df9a8e80b2153f0b/assets/img/GameDocs/UML/Trip%20-%20Updated.jpg)
 
 ## Scene Inheritence
 ![Scene Class & Inheritence](https://github.com/JoanWithTehBone/trip/blob/38f30b1de92b32e14f05139e48f0d4ed1c7c87c4/assets/img/GameDocs/UML/Trip-Scene.jpg)
