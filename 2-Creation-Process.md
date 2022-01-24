@@ -9,20 +9,20 @@
 ***
 
 ## Planning
-Sprint 1:
+**[Sprint 1:](https://github.com/JoanWithTehBone/trip/projects/1)**
 * Create Player and interactable objects on the canvas
 * Have the game display specific prompts when player is colliding with an object
   
 ![Sprint 1 Board](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/Sprint-1-Board.PNG)
 
-Sprint 2:
+**[Sprint 2:](https://github.com/JoanWithTehBone/trip/projects/2)**
 * Create "quests" for each NPC
 * Display the dialogue/quest details to the screen
 * Prepare a demonstration for the school children
   
 ![Sprint 2 Board](https://github.com/JoanWithTehBone/trip/blob/a60242cd3e0fde8eee5090dac8fffdc5722a3e4e/assets/img/GameDocs/Sprint-2-Board.PNG)
-  
-Sprint 3:
+
+**[Sprint 3:](https://github.com/JoanWithTehBone/trip/projects/3)**
 * Finalise visual details
 * Have the game transition from Start Screen \-> Villager Quests \-> Monster Fight  \-> End Game Screen
 * Complete project documentation
